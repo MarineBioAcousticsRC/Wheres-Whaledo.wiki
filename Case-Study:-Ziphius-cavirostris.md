@@ -2,20 +2,21 @@ The _Where's Whaledo_ repository includes a goose-beaked whale case study with o
 
 If using our practice data, skip to step 4.
 
-### 1. Find your instrument positions, hydrophone locations, and sound speeds. 
-If you're using our practice data, these are already calculated for you and can be found in the practice data folder. To learn how these were calculated, or to calculate them yourself for your own data, visit [[ here | Calculate Hydrophone Positions]]. 
+### 1. Instrument orientations
+Calculate instrument positions, hydrophone orientations, and sound speeds. If you're using our practice data, these are already calculated for you and can be found in the practice data folder. To learn how these were calculated, or to calculate them yourself for your own data, visit [[ here | Calculate Hydrophone Positions]]. 
 
 <img width="908" alt="Screenshot 2024-05-29 at 3 25 39 PM" src="https://github.com/MarineBioAcousticsRC/wheres-whaledo/assets/81193849/2d7c83cd-6124-4de8-973e-ae147c970d00">
 
 <br>
 <br>
 
-### 2. Find _Ziphius cavirostris_ encounters in your dataset.
+### 2. Find whale encounters.
 _Ziphius cavirostris_ encounters were located in our dataset using a machine learning workflow ([Frasier et al 2017](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005823), [Frasier et al 2021](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1009613), [Triton software](https://github.com/MarineBioAcousticsRC/Triton), [DetEdit software](https://github.com/MarineBioAcousticsRC/DetEdit)). Learn more about this process by reading the [Where's Whaledo publication](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011456).
 
 <br>
 
-### 3. Run the detector to calculate azimuth and elevation values for each echolocation click using the detect_clicks_4ch function. 
+### 3. Run detector
+Run the detector to calculate azimuth and elevation values for each echolocation click using the detect_clicks_4ch function. 
 You can use the script run_detector_per_array.m in the detection folder. This will output a DET file that contains information about the direction of arrival and time of each click. For more information on this step, including equations, see the [Where's Whaledo publication](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011456).
 
 <img width="917" alt="Screenshot 2024-05-29 at 3 51 14 PM" src="https://github.com/MarineBioAcousticsRC/wheres-whaledo/assets/81193849/b1951550-9435-4a97-a997-aab7f5306549">
@@ -23,5 +24,5 @@ You can use the script run_detector_per_array.m in the detection folder. This wi
 <br>
 <br>
 
-### 4. Run the brushDOA interface.
+### 4. Run brushDOA interface.
 
