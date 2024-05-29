@@ -8,7 +8,7 @@ This software package has been used to process long-term acoustic datasets of go
 
 [Read the Where's Whaledo article here.](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011456)
 
-To get started, take a look at the goose-beaked whale case study [[here|Case Study: Ziphius cavirostris]].
+### To get started, take a look at the goose-beaked whale case study [[here|Case Study: Ziphius cavirostris]].
 
 This repository is currently maintained by Lauren Baggett (lbaggett@ucsd.edu).
 
