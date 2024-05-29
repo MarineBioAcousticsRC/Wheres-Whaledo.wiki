@@ -30,5 +30,18 @@ Run the brushDOA interface to visualize detections on each array in azimuth-elev
 <img width="912" alt="Screenshot 2024-05-29 at 4 17 32 PM" src="https://github.com/MarineBioAcousticsRC/wheres-whaledo/assets/81193849/b512f791-683e-481d-902d-8a59534c8823">
 
 <br>
+<br>
+
 This interface is used to remove signals not produced by goose-beaked whales. Individual whales are labeled and associated between arrays. For a more detailed description of how the interface works, visit [[ here | Using the brushDOA Interface]].
 
+![journal pcbi 1011456 g003](https://github.com/MarineBioAcousticsRC/wheres-whaledo/assets/81193849/fe0ffc26-a19b-41e8-be1c-4b06b1315fc9)
+
+Figure from the [Where's Whaledo publication](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011456).
+
+<br>
+
+### 5. DOA intersect
+Intersect DOA points to get 3D whale positions using the det_to_3d_loc_DOA.m script in the DOA_small_aperture folder. Input the H matrices for each 4-channel array, found in the practice_data folder.
+<img width="912" alt="Screenshot 2024-05-29 at 4 17 32 PM" src="https://github.com/MarineBioAcousticsRC/wheres-whaledo/assets/81193849/b512f791-683e-481d-902d-8a59534c8823">
+
+You will generate first a struct and figure with the 3D positions of each click detected on both arrays. Next, you will generate a 3D figure with a smoothing spline fit through the 3D points.
