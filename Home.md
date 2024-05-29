@@ -4,7 +4,7 @@
 
 A TDOA/DOA localization software package created to track echolocating marine mammals, specifically goose-beaked whale (_Ziphius cavirostris_). This software was created by Dr. Eric Snyder (@ericSnyderSIO) and is currently optimized for use with small-aperture tetrahedral hydrophone arrays.
 
-This software package has been used to process long-term acoustic datasets of goose-beaked whale echolocation clicks, but settings can be modified to process stereotyped impulsive signals from other odontocete species.
+This software package has been used to process long-term acoustic datasets of goose-beaked whale echolocation clicks, but settings can be modified to process stereotyped impulsive signals produced by other odontocete species.
 
 [Read the Where's Whaledo article here.](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011456)
 
