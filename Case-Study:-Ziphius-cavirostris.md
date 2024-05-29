@@ -25,4 +25,10 @@ You can use the script run_detector_per_array.m in the detection folder. This wi
 <br>
 
 ### 4. Run brushDOA interface
+Run the brushDOA interface to visualize detections on each array in azimuth-elevation space. Use the Analyze_detections.m script in the DOA_small_aperture folder.
+
+<img width="912" alt="Screenshot 2024-05-29 at 4 17 32 PM" src="https://github.com/MarineBioAcousticsRC/wheres-whaledo/assets/81193849/b512f791-683e-481d-902d-8a59534c8823">
+
+<br>
+This interface is used to remove signals not produced by goose-beaked whales. Individual whales are labeled and associated between arrays. For a more detailed description of how the interface works, visit [[ here | Using the brushDOA Interface]].
 
