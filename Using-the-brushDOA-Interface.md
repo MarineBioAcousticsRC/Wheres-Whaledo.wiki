@@ -22,5 +22,32 @@ It is clear visually which detections are from the target species and which are 
 ![rawDOA_labeled](https://github.com/MarineBioAcousticsRC/wheres-whaledo/assets/81193849/a18a9a4b-7c4b-4879-a4ab-0c7928da43c6)
 
 Once you've identified these signals, remove them by brushing over them and deleting them (use the 'd' keystroke command).
+<img width="1512" alt="Screenshot 2024-05-29 at 5 21 40 PM" src="https://github.com/MarineBioAcousticsRC/wheres-whaledo/assets/81193849/51c54ed8-8a61-4f44-8848-095e19e28bb9">
+
 
 ### 4. Label individual whales
+
+Once removing detections not produced by whales, start assigning labels to individuals. Since there are more detections on the second array (bottom three plots), it makes sense to label these plots first.
+<img width="1511" alt="Screenshot 2024-05-29 at 5 27 44 PM" src="https://github.com/MarineBioAcousticsRC/wheres-whaledo/assets/81193849/750cfc28-f5cb-4258-9f05-1c58d6ca0aa7">
+
+There are two individual whales, labeled in color:
+<img width="1510" alt="Screenshot 2024-05-29 at 5 29 56 PM" src="https://github.com/MarineBioAcousticsRC/wheres-whaledo/assets/81193849/3700e9b0-97c4-4314-8569-30fc99e36dd6">
+
+### 5. Associate whales
+
+Match whale labels on the second array to the detections on the first using inter-click intervals. For more information on how this works, see the [Where's Whaledo publication](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011456). Use the 'a' keystroke command.
+
+<img width="1510" alt="Screenshot 2024-05-29 at 5 36 24 PM" src="https://github.com/MarineBioAcousticsRC/wheres-whaledo/assets/81193849/809a97f2-d4b5-403f-a32c-27c4c79b742b">
+
+After association:
+
+<img width="1508" alt="Screenshot 2024-05-29 at 5 38 04 PM" src="https://github.com/MarineBioAcousticsRC/wheres-whaledo/assets/81193849/9268223a-c797-4677-9853-634241ca2fc5">
+
+
+### 6. Final brushing
+
+After association, finish brushing detections on all arrays. Make sure that each detection has received a label! Save the cleaned encounter.
+
+<img width="1511" alt="Screenshot 2024-05-29 at 5 40 00 PM" src="https://github.com/MarineBioAcousticsRC/wheres-whaledo/assets/81193849/a561262d-0d1f-4b0b-adfd-206c2ec2666d">
+
+
