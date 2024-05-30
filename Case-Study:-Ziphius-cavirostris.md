@@ -45,3 +45,7 @@ Intersect DOA points to get 3D whale positions using the det_to_3d_loc_DOA.m scr
 <img width="912" alt="Screenshot 2024-05-29 at 4 17 32 PM" src="https://github.com/MarineBioAcousticsRC/wheres-whaledo/assets/81193849/b512f791-683e-481d-902d-8a59534c8823">
 
 You will generate first a struct and figure with the 3D positions of each click detected on both arrays. Next, you will generate a 3D figure with a smoothing spline fit through the 3D points.
+
+![3Dfigs](https://github.com/MarineBioAcousticsRC/wheres-whaledo/assets/81193849/acb3b842-c854-4e6e-bc56-36400134b8a8)
+
+Localized points (left) and spline fit to those points (right).
