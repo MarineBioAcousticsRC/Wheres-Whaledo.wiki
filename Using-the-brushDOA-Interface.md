@@ -43,6 +43,8 @@ After association:
 
 <img width="1508" alt="Screenshot 2024-05-29 at 5 38 04 PM" src="https://github.com/MarineBioAcousticsRC/wheres-whaledo/assets/81193849/9268223a-c797-4677-9853-634241ca2fc5">
 
+Although there are two whales present, only one whale was recorded on both arrays (labeled here in red). This is the only whale that we will be able to calculate 3D locations for.
+
 
 ### 6. Final brushing
 
