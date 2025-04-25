@@ -15,4 +15,4 @@ This repository is currently maintained by Lauren Baggett (lbaggett@ucsd.edu).
 ***
 
 See these links to research that used this software:
-* [Long-term monitoring of Cuvier's beaked whale diving behavior in southern California using 3D tracking from fixed hydrophone arrays](https://escholarship.org/uc/item/0hb4f3bf)
+* [Long-term monitoring of Ziphius cavirostris behavior using 3D tracking from fixed hydrophone arrays off Southern California](https://doi.org/10.21203/rs.3.rs-6348105/v1)
