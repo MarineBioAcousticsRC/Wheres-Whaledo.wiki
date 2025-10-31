@@ -11,7 +11,7 @@ Calculate instrument positions, hydrophone orientations, and sound speeds. If yo
 <br>
 
 ### 2. Find whale encounters
-_Ziphius cavirostris_ encounters were located in our dataset using a machine learning workflow ([Frasier et al 2017](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005823), [Frasier et al 2021](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1009613), [Triton software](https://github.com/MarineBioAcousticsRC/Triton), [DetEdit software](https://github.com/MarineBioAcousticsRC/DetEdit)). Learn more about this process by reading the [Where's Whaledo publication](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1011456).
+_Ziphius cavirostris_ encounters were located in our dataset using a machine learning workflow ([Frasier et al 2017](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005823), [Frasier et al 2021](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1009613), [Triton software](https://github.com/MarineBioAcousticsRC/Triton), [DetEdit software](https://github.com/MarineBioAcousticsRC/DetEdit)). Learn more about this process in [Baggett et al., 2025](https://doi.org/10.21203/rs.3.rs-6348105/v1).
 
 <br>
 
