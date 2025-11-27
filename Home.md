@@ -15,6 +15,6 @@ This repository is currently maintained by Lauren Baggett (lbaggett@ucsd.edu).
 ***
 
 See these links to research that used this software:
-* [Long-term monitoring of Ziphius cavirostris behavior using 3D tracking from fixed hydrophone arrays off Southern California](https://doi.org/10.21203/rs.3.rs-6348105/v1)
+* [Long-term monitoring of Ziphius cavirostris behavior using 3D tracking from fixed hydrophone arrays off Southern California](https://doi.org/10.1038/s41598-025-24490-x)
 
 * [False Killer Whale and Short-finned Pilot Whale Diving Behavior Inferred from 3D Tracking Using Long-Term Passive Acoustic Monitoring Offshore Lāna‘i, Hawai’i](https://escholarship.org/uc/item/21b8c14f)
